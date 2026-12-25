@@ -52,4 +52,3 @@ To deploy a Worker named `hello` from a local file, run the following command. T
 Git ignores the local credentials file and the default export at the repository root. Keep backups and custom exports out of version control. Check staged changes before publishing. If a token was exposed, revoke it and create a replacement.
 
 Use a separate directory for public Worker assets. The uploader recursively reads that directory and does not apply Git ignore rules. Avoid sharing raw logs, tail URLs, or shell traces. Command arguments, including secret values, can appear in process listings and shell history.
-
