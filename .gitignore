@@ -1,0 +1,9 @@
+/credentials.toml
+/credentials.toml.*
+/d1-export.sql
+.DS_Store
+/.aws/
+/.agents/
+/.codex/
+/cloudflare.toml
+/cloudflare.toml.*
